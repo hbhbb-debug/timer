@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f8ff;
+  font-family: "Segoe UI", "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+  padding: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dbe4ff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.08);
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card.finished {
+  border-color: #2563eb;
+  box-shadow: 0 10px 40px rgba(37, 99, 235, 0.35);
+  animation: pulse 1s ease-in-out 2;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+.logo {
+  max-width: 220px;
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #2563eb;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.display {
+  font-size: 72px;
+  font-weight: 700;
+  color: #1d4ed8;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.status {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 32px;
+  min-height: 20px;
+}
+
+.preset-group {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.custom-group {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.custom-group input {
+  flex: 1;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #1e293b;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.custom-group input:focus {
+  border-color: #2563eb;
+}
+
+.preset-btn {
+  flex: 1;
+  padding: 12px 0;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.preset-btn:hover {
+  background: #dbeafe;
+}
+
+.preset-btn:active {
+  transform: scale(0.97);
+}
+
+.preset-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.control-group {
+  display: flex;
+  gap: 12px;
+}
+
+.control-btn {
+  flex: 1;
+  padding: 14px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #e2e8f0;
+  color: #334155;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.control-btn:hover:not(:disabled) {
+  background: #cbd5e1;
+}
+
+.control-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.control-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.control-btn.primary {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.control-btn.primary:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 36px 24px;
+  }
+  .display {
+    font-size: 56px;
+  }
+}

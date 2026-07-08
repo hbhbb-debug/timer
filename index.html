@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>집중 타이머</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="BI_기본형.jpg" id="favicon">
+</head>
+<body>
+  <main class="card" id="card">
+    <img class="logo" src="BI_기본형.jpg" alt="BI 로고">
+    <p class="subtitle">FOCUS TIMER</p>
+
+    <div class="display">
+      <span id="time-display">15:00</span>
+    </div>
+
+    <p class="status" id="status-text">시작 버튼을 눌러 집중을 시작하세요</p>
+
+    <div class="preset-group">
+      <button class="preset-btn" data-minutes="15">15분</button>
+      <button class="preset-btn" data-minutes="30">30분</button>
+    </div>
+
+    <div class="custom-group">
+      <input type="number" id="custom-minutes" min="1" max="180" placeholder="분 직접 입력">
+      <button class="preset-btn" id="custom-btn">설정</button>
+    </div>
+
+    <div class="control-group">
+      <button class="control-btn primary" id="start-btn">시작</button>
+      <button class="control-btn" id="pause-btn" disabled>일시정지</button>
+      <button class="control-btn" id="reset-btn">리셋</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
